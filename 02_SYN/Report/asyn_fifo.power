@@ -1,0 +1,58 @@
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : asyn_fifo
+Version: T-2022.03
+Date   : Sun Apr  5 16:01:01 2026
+****************************************
+
+
+Library(s) Used:
+
+    fsa0m_a_generic_core_ss1p62v125c (File: /RAID2/COURSE/BackUp/2023_Spring/iclab/iclabta01/UMC018_CBDK/CIC/SynopsysDC/db/fsa0m_a_generic_core_ss1p62v125c.db)
+
+
+Operating Conditions: WCCOM   Library: fsa0m_a_generic_core_ss1p62v125c
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+asyn_fifo              enG5K             fsa0m_a_generic_core_ss1p62v125c
+
+
+Global Operating Voltage = 1.62 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  = 366.4005 uW   (90%)
+  Net Switching Power  =  38.6493 uW   (10%)
+                         ---------
+Total Dynamic Power    = 405.0498 uW  (100%)
+
+Cell Leakage Power     = 482.6299 nW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network      0.3366            0.0000            0.0000            0.0000  (   0.00%)  i
+register       1.9941e-02        4.8568e-03        3.2610e+05            0.3618  (  89.21%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational  9.8233e-03        3.3793e-02        1.5653e+05        4.3772e-02  (  10.79%)
+--------------------------------------------------------------------------------------------------
+Total              0.3664 mW     3.8649e-02 mW     4.8263e+05 pW         0.4055 mW
+1

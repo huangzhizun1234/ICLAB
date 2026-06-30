@@ -1,0 +1,16 @@
+ 
+****************************************
+check_design summary:
+Version:     T-2022.03
+Date:        Sun Apr  5 15:57:32 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Cells                                                               2
+    Cells do not drive (LINT-1)                                     2
+--------------------------------------------------------------------------------
+
+Warning: In design 'write_controll_ADDRSIZE3', cell 'B_1' does not drive any nets. (LINT-1)
+Warning: In design 'read_controll_ADDRSIZE3', cell 'B_1' does not drive any nets. (LINT-1)
+1

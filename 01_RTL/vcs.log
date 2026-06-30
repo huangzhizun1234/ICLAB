@@ -1,0 +1,239 @@
+Command: vcs -timescale=1ns/1fs -j8 -sverilog +v2k -full64 -Mupdate -R -debug_access+all \
+-y /usr/cad/synopsys/synthesis/cur/dw/sim_ver/ +libext+.v -f filelist.f -o simv -l \
+vcs.log -P /usr/cad/synopsys/verdi/2019.06//share/PLI/VCS/linux64/novas.tab /usr/cad/synopsys/verdi/2019.06//share/PLI/VCS/linux64/pli.a \
++define+RTL +notimingchecks
+*** Using c compiler gcc instead of cc ...
+                         Chronologic VCS (TM)
+         Version T-2022.06_Full64 -- Sun Apr  5 15:57:00 2026
+
+                    Copyright (c) 1991 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'TESTBED.v'
+Parsing included file '../00_TESTBED/PATTERN.v'.
+Back to file 'TESTBED.v'.
+Parsing included file 'asyn_fifo_final.v'.
+Back to file 'TESTBED.v'.
+Top Level Modules:
+       TESTBED
+TimeScale is 1 ns / 1 ps
+Starting vcs inline pass...
+
+
+Note-[VCS_PARAL] Parallel code-gen enabled
+  VCS is running with parallel code generation(-j)...
+
+1 module and 0 UDP read.
+recompiling module TESTBED
+make[1]: Entering directory `/RAID2/COURSE/2026_Spring/iclab/iclab086/SPRING2026_LAB01/01_RTL/csrc' \
+
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+ld -shared  -Bsymbolic   -o .//../simv.daidir//_cuarc0.so objs/amcQw_d.o 
+rm -f _cuarc0.so
+if [ -x ../simv ]; then chmod a-x ../simv; fi
+g++  -o ../simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir \
+-Wl,-rpath=/usr/cad/synopsys/vcs/2022.06/linux64/lib -L/usr/cad/synopsys/vcs/2022.06/linux64/lib \
+-Wl,-rpath-link=./  /usr/lib64/libnuma.so.1     _166482_archive_1.so _166499_archive_1.so \
+_prev_archive_1.so _cuarc0.so  SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o \
+rmar_llvm_0_1.o rmar_llvm_0_0.o           -lvirsim -lerrorinf -lsnpsmalloc -lvfs \
+/usr/cad/synopsys/verdi/2019.06//share/PLI/VCS/linux64/pli.a    -lvcsnew -lsimprofile \
+-luclinative /usr/cad/synopsys/vcs/2022.06/linux64/lib/vcs_tls.o   -Wl,-whole-archive \
+-lvcsucli    -Wl,-no-whole-archive        _vcs_pli_stub_.o   /usr/cad/synopsys/vcs/2022.06/linux64/lib/vcs_save_restore_new.o \
+/usr/cad/synopsys/verdi/2019.06//share/PLI/VCS/LINUX64/pli.a -ldl -lm  -lc -lpthread \
+-ldl 
+../simv up to date
+make[1]: Leaving directory `/RAID2/COURSE/2026_Spring/iclab/iclab086/SPRING2026_LAB01/01_RTL/csrc' \
+
+Command: /RAID2/COURSE/2026_Spring/iclab/iclab086/SPRING2026_LAB01/01_RTL/./simv +v2k +libext+.v -a vcs.log +define+RTL +notimingchecks
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06_Full64; Runtime version T-2022.06_Full64;  Apr  5 15:57 2026
+*Verdi* Loading libsscore_vcs201906.so
+FSDB Dumper for VCS, Release Verdi_P-2019.06, Linux x86_64/64bit, 05/26/2019
+(C) 1996 - 2019 by Synopsys, Inc.
+***********************************************************************
+*  ERROR -                                                            *
+*  The simulator version is newer than the FSDB dumper version which  *
+*  may cause abnormal behavior, please contact Synopsys support for   *
+*  assistance.                                                        *
+***********************************************************************
+*Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+*Verdi* : Create FSDB file 'asyn_fifo.fsdb'
+*Verdi* : Begin traversing the scopes, layer (0).
+*Verdi* : Enable +all dumping.
+*Verdi* : End of traversing.
+*Verdi* : Begin traversing the scopes, layer (0).
+*Verdi* : End of traversing.
+
+--- [Phase 1] Initialization and Reset ---
+
+--- [Phase 2] Burst Write to Full ---
+
+--- [Phase 3] Burst Read to Empty ---
+[PASS]  238000: Successfully read data = 51 (pop_cnt=0)
+[PASS]  263000: Successfully read data = cd (pop_cnt=1)
+[PASS]  288000: Successfully read data = 0e (pop_cnt=2)
+[PASS]  313000: Successfully read data = db (pop_cnt=3)
+[PASS]  338000: Successfully read data = 71 (pop_cnt=4)
+[PASS]  363000: Successfully read data = 63 (pop_cnt=5)
+[PASS]  388000: Successfully read data = e9 (pop_cnt=6)
+[PASS]  413000: Successfully read data = 98 (pop_cnt=7)
+
+--- [Phase 4] Hybrid Concurrent Read/Write ---
+[PASS]  538000: Successfully read data = 1f (pop_cnt=8)
+[PASS]  588000: Successfully read data = c8 (pop_cnt=9)
+[PASS]  613000: Successfully read data = 58 (pop_cnt=10)
+[PASS]  663000: Successfully read data = a8 (pop_cnt=11)
+[PASS]  713000: Successfully read data = 22 (pop_cnt=12)
+[PASS]  738000: Successfully read data = e3 (pop_cnt=13)
+[PASS]  788000: Successfully read data = 6b (pop_cnt=14)
+[PASS]  813000: Successfully read data = d6 (pop_cnt=15)
+[PASS]  838000: Successfully read data = 99 (pop_cnt=16)
+[PASS]  863000: Successfully read data = d3 (pop_cnt=17)
+[PASS]  913000: Successfully read data = 8c (pop_cnt=18)
+[PASS]  938000: Successfully read data = a6 (pop_cnt=19)
+[PASS]  963000: Successfully read data = f5 (pop_cnt=20)
+[PASS]  1013000: Successfully read data = 24 (pop_cnt=21)
+[PASS]  1088000: Successfully read data = 38 (pop_cnt=22)
+[PASS]  1138000: Successfully read data = ef (pop_cnt=23)
+[PASS]  1163000: Successfully read data = 16 (pop_cnt=24)
+[PASS]  1238000: Successfully read data = f9 (pop_cnt=25)
+[PASS]  1263000: Successfully read data = 87 (pop_cnt=26)
+[PASS]  1363000: Successfully read data = 53 (pop_cnt=27)
+[PASS]  1388000: Successfully read data = 0f (pop_cnt=28)
+[PASS]  1488000: Successfully read data = f9 (pop_cnt=29)
+[PASS]  1513000: Successfully read data = 57 (pop_cnt=30)
+[PASS]  1563000: Successfully read data = c2 (pop_cnt=31)
+[PASS]  1613000: Successfully read data = 06 (pop_cnt=32)
+[PASS]  1638000: Successfully read data = c6 (pop_cnt=33)
+[PASS]  1663000: Successfully read data = f6 (pop_cnt=34)
+[PASS]  1688000: Successfully read data = 50 (pop_cnt=35)
+[PASS]  1738000: Successfully read data = ae (pop_cnt=36)
+[PASS]  1788000: Successfully read data = 03 (pop_cnt=37)
+[PASS]  1838000: Successfully read data = 7a (pop_cnt=38)
+[PASS]  1863000: Successfully read data = e5 (pop_cnt=39)
+[PASS]  1913000: Successfully read data = f0 (pop_cnt=40)
+[PASS]  1938000: Successfully read data = f9 (pop_cnt=41)
+[PASS]  1963000: Successfully read data = c0 (pop_cnt=42)
+[PASS]  1988000: Successfully read data = 83 (pop_cnt=43)
+[PASS]  2038000: Successfully read data = 2d (pop_cnt=44)
+[PASS]  2063000: Successfully read data = 76 (pop_cnt=45)
+[PASS]  2113000: Successfully read data = 9a (pop_cnt=46)
+[PASS]  2163000: Successfully read data = d1 (pop_cnt=47)
+[PASS]  2213000: Successfully read data = 3a (pop_cnt=48)
+[PASS]  2238000: Successfully read data = be (pop_cnt=49)
+[PASS]  2263000: Successfully read data = de (pop_cnt=50)
+[PASS]  2288000: Successfully read data = ed (pop_cnt=51)
+[PASS]  2313000: Successfully read data = 06 (pop_cnt=52)
+[PASS]  2363000: Successfully read data = e9 (pop_cnt=53)
+[PASS]  2413000: Successfully read data = 65 (pop_cnt=54)
+[PASS]  2488000: Successfully read data = 83 (pop_cnt=55)
+[PASS]  2538000: Successfully read data = 57 (pop_cnt=56)
+[PASS]  2563000: Successfully read data = 91 (pop_cnt=57)
+[PASS]  2613000: Successfully read data = 95 (pop_cnt=58)
+[PASS]  2638000: Successfully read data = 29 (pop_cnt=59)
+[PASS]  2663000: Successfully read data = 0b (pop_cnt=60)
+[PASS]  2688000: Successfully read data = 19 (pop_cnt=61)
+[PASS]  2713000: Successfully read data = 0d (pop_cnt=62)
+[PASS]  2738000: Successfully read data = 61 (pop_cnt=63)
+[PASS]  2763000: Successfully read data = 9c (pop_cnt=64)
+[PASS]  2788000: Successfully read data = 12 (pop_cnt=65)
+[PASS]  2813000: Successfully read data = aa (pop_cnt=66)
+[PASS]  2838000: Successfully read data = ba (pop_cnt=67)
+[PASS]  2863000: Successfully read data = 56 (pop_cnt=68)
+[PASS]  2938000: Successfully read data = 16 (pop_cnt=69)
+[PASS]  2963000: Successfully read data = 82 (pop_cnt=70)
+[PASS]  3063000: Successfully read data = 93 (pop_cnt=71)
+[PASS]  3088000: Successfully read data = 32 (pop_cnt=72)
+[PASS]  3113000: Successfully read data = 64 (pop_cnt=73)
+[PASS]  3138000: Successfully read data = f8 (pop_cnt=74)
+[PASS]  3163000: Successfully read data = 97 (pop_cnt=75)
+[PASS]  3288000: Successfully read data = 7a (pop_cnt=76)
+[PASS]  3313000: Successfully read data = b1 (pop_cnt=77)
+[PASS]  3363000: Successfully read data = 5d (pop_cnt=78)
+[PASS]  3488000: Successfully read data = bb (pop_cnt=79)
+[PASS]  3538000: Successfully read data = 82 (pop_cnt=80)
+[PASS]  3563000: Successfully read data = d9 (pop_cnt=81)
+[PASS]  3588000: Successfully read data = 46 (pop_cnt=82)
+[PASS]  3613000: Successfully read data = d9 (pop_cnt=83)
+[PASS]  3713000: Successfully read data = 1b (pop_cnt=84)
+[PASS]  3738000: Successfully read data = 66 (pop_cnt=85)
+[PASS]  3763000: Successfully read data = e7 (pop_cnt=86)
+[PASS]  3813000: Successfully read data = 09 (pop_cnt=87)
+[PASS]  3888000: Successfully read data = 43 (pop_cnt=88)
+[PASS]  3913000: Successfully read data = f1 (pop_cnt=89)
+[PASS]  3938000: Successfully read data = 0f (pop_cnt=90)
+[PASS]  3963000: Successfully read data = dc (pop_cnt=91)
+[PASS]  3988000: Successfully read data = e0 (pop_cnt=92)
+[PASS]  4013000: Successfully read data = 74 (pop_cnt=93)
+[PASS]  4038000: Successfully read data = 75 (pop_cnt=94)
+[PASS]  4088000: Successfully read data = 25 (pop_cnt=95)
+[PASS]  4113000: Successfully read data = 4f (pop_cnt=96)
+[PASS]  4138000: Successfully read data = d6 (pop_cnt=97)
+[PASS]  4163000: Successfully read data = 35 (pop_cnt=98)
+[PASS]  4238000: Successfully read data = 44 (pop_cnt=99)
+[PASS]  4338000: Successfully read data = 58 (pop_cnt=100)
+[PASS]  4363000: Successfully read data = 22 (pop_cnt=101)
+[PASS]  4438000: Successfully read data = 5d (pop_cnt=102)
+[PASS]  4463000: Successfully read data = e6 (pop_cnt=103)
+[PASS]  4563000: Successfully read data = 2d (pop_cnt=104)
+[PASS]  4588000: Successfully read data = 82 (pop_cnt=105)
+[PASS]  4688000: Successfully read data = dd (pop_cnt=106)
+[PASS]  4713000: Successfully read data = b5 (pop_cnt=107)
+[PASS]  4738000: Successfully read data = 45 (pop_cnt=108)
+[PASS]  4763000: Successfully read data = 17 (pop_cnt=109)
+[PASS]  4813000: Successfully read data = 75 (pop_cnt=110)
+[PASS]  4838000: Successfully read data = f9 (pop_cnt=111)
+[PASS]  4863000: Successfully read data = 04 (pop_cnt=112)
+[PASS]  4888000: Successfully read data = 78 (pop_cnt=113)
+[PASS]  4913000: Successfully read data = 38 (pop_cnt=114)
+[PASS]  4963000: Successfully read data = c3 (pop_cnt=115)
+[PASS]  4988000: Successfully read data = 6c (pop_cnt=116)
+[PASS]  5013000: Successfully read data = 87 (pop_cnt=117)
+[PASS]  5063000: Successfully read data = 6b (pop_cnt=118)
+[PASS]  5088000: Successfully read data = 4b (pop_cnt=119)
+[PASS]  5138000: Successfully read data = 50 (pop_cnt=120)
+[PASS]  5163000: Successfully read data = 76 (pop_cnt=121)
+[PASS]  5188000: Successfully read data = 4b (pop_cnt=122)
+[PASS]  5213000: Successfully read data = 12 (pop_cnt=123)
+[PASS]  5238000: Successfully read data = 72 (pop_cnt=124)
+[PASS]  5263000: Successfully read data = b9 (pop_cnt=125)
+[PASS]  5338000: Successfully read data = 06 (pop_cnt=126)
+[PASS]  5363000: Successfully read data = bd (pop_cnt=127)
+[PASS]  5413000: Successfully read data = 71 (pop_cnt=128)
+[INFO] Phase 4: Write Thread Finished.
+[PASS]  5463000: Successfully read data = 21 (pop_cnt=129)
+[PASS]  5488000: Successfully read data = 4f (pop_cnt=130)
+[PASS]  5513000: Successfully read data = 44 (pop_cnt=131)
+[PASS]  5538000: Successfully read data = a2 (pop_cnt=132)
+[PASS]  5638000: Successfully read data = b0 (pop_cnt=133)
+[PASS]  5663000: Successfully read data = 11 (pop_cnt=134)
+[PASS]  5738000: Successfully read data = 8b (pop_cnt=135)
+[INFO] Phase 4: Read Thread Finished.
+
+--- [Phase 5] Flushing remaining data ---
+
+=============================================
+   ALL PATTERN TESTS PASSED SUCCESSFULLY!    
+=============================================
+
+$finish called from file "../00_TESTBED/PATTERN.v", line 178.
+$finish at simulation time             12987500
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 12987500 ps
+CPU Time:      0.350 seconds;       Data structure size:   0.0Mb
+Sun Apr  5 15:57:03 2026
+CPU time: .509 seconds to compile + .436 seconds to elab + .361 seconds to link + .390 seconds in simulation

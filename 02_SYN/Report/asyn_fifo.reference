@@ -1,0 +1,60 @@
+ 
+****************************************
+Report : reference
+Design : asyn_fifo
+Version: T-2022.03
+Date   : Sun Apr  5 16:01:01 2026
+****************************************
+
+Attributes:
+    b - black box (unknown)
+   bo - allows boundary optimization
+    d - dont_touch
+   mo - map_only
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    s - synthetic operator
+    u - contains unmapped logic
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AN2                fsa0m_a_generic_core_ss1p62v125c
+                                 12.499200       1     12.499200  
+AN2B1S             fsa0m_a_generic_core_ss1p62v125c
+                                 15.624000       2     31.247999  
+AN4B1S             fsa0m_a_generic_core_ss1p62v125c
+                                 21.873600       2     43.747200  
+AOI22S             fsa0m_a_generic_core_ss1p62v125c
+                                 18.748800      33    618.710409  
+DFFSBN             fsa0m_a_generic_core_ss1p62v125c
+                                 65.620796       1     65.620796  n
+INV1S              fsa0m_a_generic_core_ss1p62v125c
+                                  6.249600      24    149.990398  
+MOAI1S             fsa0m_a_generic_core_ss1p62v125c
+                                 18.748800      82   1537.401623  
+MUX2S              fsa0m_a_generic_core_ss1p62v125c
+                                 21.873600       8    174.988800  
+ND2S               fsa0m_a_generic_core_ss1p62v125c
+                                  9.374400      22    206.236803  
+ND3S               fsa0m_a_generic_core_ss1p62v125c
+                                 12.499200       6     74.995199  
+NR2                fsa0m_a_generic_core_ss1p62v125c
+                                  9.374400       2     18.748800  
+NR2P               fsa0m_a_generic_core_ss1p62v125c
+                                 18.748800       2     37.497601  
+OA12S              fsa0m_a_generic_core_ss1p62v125c
+                                 18.748800       1     18.748800  
+OAI12HS            fsa0m_a_generic_core_ss1p62v125c
+                                 18.748800       1     18.748800  
+OAI22S             fsa0m_a_generic_core_ss1p62v125c
+                                 18.748800       1     18.748800  
+OR2B1S             fsa0m_a_generic_core_ss1p62v125c
+                                 15.624000       1     15.624000  
+QDFFRBS            fsa0m_a_generic_core_ss1p62v125c
+                                 59.371201      31   1840.507217  n
+QDFFS              fsa0m_a_generic_core_ss1p62v125c
+                                 53.121601      64   3399.782471  n
+-----------------------------------------------------------------------------
+Total 18 references                                  8283.844917
+1

@@ -1,0 +1,21 @@
+ 
+****************************************
+Report : clocks
+Design : asyn_fifo
+Version: T-2022.03
+Date   : Sun Apr  5 16:01:01 2026
+****************************************
+
+Attributes:
+    d - dont_touch_network
+    f - fix_hold
+    p - propagated_clock
+    G - generated_clock
+    g - lib_generated_clock
+
+Clock          Period   Waveform            Attrs     Sources
+--------------------------------------------------------------------------------
+clk_r           25.00   {0 12.5}                      {rclk}
+clk_w           10.00   {0 5}                         {wclk}
+--------------------------------------------------------------------------------
+1

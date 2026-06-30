@@ -1,0 +1,152 @@
+{
+    "std": [
+        "std",
+        "reYIK",
+        "module",
+        1
+    ],
+    "pattern": [
+        "pattern",
+        "KH9Qb",
+        "module",
+        2
+    ],
+    "asyn_fifo": [
+        "asyn_fifo",
+        "kWy9z",
+        "module",
+        3
+    ],
+    "TESTBED": [
+        "TESTBED",
+        "TAUdR",
+        "module",
+        4
+    ],
+    "AN2": [
+        "AN2",
+        "tIBHS",
+        "module",
+        5
+    ],
+    "AN2B1S": [
+        "AN2B1S",
+        "RW6WH",
+        "module",
+        6
+    ],
+    "AN4B1S": [
+        "AN4B1S",
+        "nQnpH",
+        "module",
+        7
+    ],
+    "AOI22S": [
+        "AOI22S",
+        "wrIhr",
+        "module",
+        8
+    ],
+    "DFFSBN": [
+        "DFFSBN",
+        "JNkc3",
+        "module",
+        9
+    ],
+    "INV1S": [
+        "INV1S",
+        "wqgB3",
+        "module",
+        10
+    ],
+    "MOAI1S": [
+        "MOAI1S",
+        "dKZ8Z",
+        "module",
+        11
+    ],
+    "MUX2S": [
+        "MUX2S",
+        "GKnxP",
+        "module",
+        12
+    ],
+    "ND2S": [
+        "ND2S",
+        "aS1Fw",
+        "module",
+        13
+    ],
+    "ND3S": [
+        "ND3S",
+        "Qjpqr",
+        "module",
+        14
+    ],
+    "NR2": [
+        "NR2",
+        "DUIFi",
+        "module",
+        15
+    ],
+    "NR2P": [
+        "NR2P",
+        "czfxV",
+        "module",
+        16
+    ],
+    "OA12S": [
+        "OA12S",
+        "LG6yq",
+        "module",
+        17
+    ],
+    "OAI12HS": [
+        "OAI12HS",
+        "gULCp",
+        "module",
+        18
+    ],
+    "OAI22S": [
+        "OAI22S",
+        "g6FeY",
+        "module",
+        19
+    ],
+    "OR2B1S": [
+        "OR2B1S",
+        "jPMKn",
+        "module",
+        20
+    ],
+    "QDFFRBS": [
+        "QDFFRBS",
+        "v1qZ5",
+        "module",
+        21
+    ],
+    "QDFFS": [
+        "QDFFS",
+        "u7VEY",
+        "module",
+        22
+    ],
+    "...MASTER...": [
+        "SIM",
+        "amcQw",
+        "module",
+        23
+    ],
+    "dffrsb_udp": [
+        "dffrsb_udp",
+        "qndjy",
+        "udp",
+        24
+    ],
+    "mux2_udp": [
+        "mux2_udp",
+        "Sbaqa",
+        "udp",
+        25
+    ]
+}

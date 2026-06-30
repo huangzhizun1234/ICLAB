@@ -1,0 +1,43 @@
+ 
+****************************************
+Report : area
+Design : asyn_fifo
+Version: T-2022.03
+Date   : Sun Apr  5 16:01:01 2026
+****************************************
+
+Library(s) Used:
+
+    fsa0m_a_generic_core_ss1p62v125c (File: /RAID2/COURSE/BackUp/2023_Spring/iclab/iclabta01/UMC018_CBDK/CIC/SynopsysDC/db/fsa0m_a_generic_core_ss1p62v125c.db)
+
+Number of ports:                           24
+Number of nets:                           298
+Number of cells:                          284
+Number of combinational cells:            188
+Number of sequential cells:                96
+Number of macros/black boxes:               0
+Number of buf/inv:                         24
+Number of references:                      18
+
+Combinational area:               2977.934433
+Buf/Inv area:                      149.990398
+Noncombinational area:            5305.910484
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                  8283.844917
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  ---------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-     Noncombi-  Black-
+                                  Total      Total    national   national   boxes   Design
+--------------------------------  ---------  -------  ---------  ---------  ------  ---------
+asyn_fifo                         8283.8449    100.0  2977.9344  5305.9105  0.0000  asyn_fifo
+--------------------------------  ---------  -------  ---------  ---------  ------  ---------
+Total                                                 2977.9344  5305.9105  0.0000
+
+1
